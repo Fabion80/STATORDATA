@@ -1,27 +1,28 @@
 {
   "schemaVersion": 1,
   "feedVersion": 1,
-  "archiveVersion": "stator49-fdj-2026-12-07-fb7cda60096c",
-  "lastDraw": "2026-12-07",
-  "drawCount": 2906,
+  "archiveVersion": "stator49-fdj-2026-12-09-928d8e2da7d1",
+  "lastDraw": "2026-12-09",
+  "drawCount": 2907,
   "drawCounts": {
-    "loto": 2844,
+    "loto": 2845,
     "superloto": 62
   },
   "archiveAsset": "loto_draws.json",
-  "sha256": "e41ebeab33fbdd686ba35a5bb7a800550a551683c32328eef45ebc4469f94c2f",
-  "generatedAt": "2026-12-08T06:27:24Z",
-  "checkedAt": "2026-12-09T02:36:54Z",
+  "sha256": "641fca70af2586b60288df297011a6e2ced616b747db7df40316c35e988a1b40",
+  "generatedAt": "2026-12-09T20:53:57Z",
+  "checkedAt": "2026-12-09T20:53:57Z",
   "coverageConfirmed": true,
   "expectedPublishedIds": [
-    "loto:2026-12-07"
+    "loto:2026-12-07",
+    "loto:2026-12-09"
   ],
   "nextDraw": {
-    "id": "loto:2026-12-09",
+    "id": "loto:2026-12-12",
     "game": "loto",
-    "date": "2026-12-09",
-    "plannedAt": "2026-12-09T20:55:00.000+01:00"
+    "date": "2026-12-12",
+    "plannedAt": "2026-12-12T20:55:00.000+01:00"
   },
   "source": "FDJ — collecte centralisée STATORDATA",
-  "archiveUrl": "https://github.com/Fabion80/STATORDATA/releases/download/data-2026-12-07-fb7cda60096c/loto_draws.json"
+  "archiveUrl": "https://github.com/Fabion80/STATORDATA/releases/download/data-2026-12-09-928d8e2da7d1/loto_draws.json"
 }
