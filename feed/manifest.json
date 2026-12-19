@@ -11,10 +11,9 @@
   "archiveAsset": "loto_draws.json",
   "sha256": "a96aaa2129c754bc5dbca438a7d512d9317e81e15531f97226dc0a3024dda663",
   "generatedAt": "2026-12-19T20:15:19Z",
-  "checkedAt": "2026-12-19T20:15:19Z",
+  "checkedAt": "2026-12-19T23:04:24Z",
   "coverageConfirmed": true,
   "expectedPublishedIds": [
-    "loto:2026-12-16",
     "loto:2026-12-19"
   ],
   "nextDraw": {
